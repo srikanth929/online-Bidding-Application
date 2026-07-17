@@ -1,0 +1,6 @@
+{
+  "name": "Online Auction and Bidding Platform",
+  "description": "A full-stack online bidding and auction platform with dual-role authentication (Buyer & Admin), real-time live countdowns, bidding history, automatic winner declaration, and comprehensive admin dashboard capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
